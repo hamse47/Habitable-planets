@@ -1,9 +1,10 @@
 {
   "name": "planets_project",
   "version": "1.0.0",
-  "description": "",
+  "description": "A Node.js tool that filters NASA Kepler exoplanet data to identify potentially habitable planets.",
   "main": "index.js",
   "scripts": {
+    "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
