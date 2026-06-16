@@ -26,9 +26,8 @@ npm install
 ```
 ## Run the application with:
 ```bash
-node app.js
+node index.js
 ```
-### Replace app.js with the entry file of your project.
 
 ### Data Sources
 The application uses data from:
