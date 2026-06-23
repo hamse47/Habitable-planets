@@ -24,29 +24,27 @@ git clone https://github.com/your-username/Habitable-Planets.git
 cd Habitable-Planets
 npm install
 ```
-## Run the application with:
+### Usage
+Run the application with:
 ```bash
-node app.js
+node index.js
 ```
-### Replace app.js with the entry file of your project.
 
-### Data Sources
-The application uses data from:
-
-### NASA Exoplanet Archive or the kepler_data.csv file i already added for you
+## Data Sources
+The application uses data from the NASA Exoplanet Archive, or the bundled `kepler_data.csv` file already included in this repository.
 
 
 ![subheader Image](https://c8.alamy.com/comp/HRJM3P/kepler-habitable-zone-exoplanets-lined-up-HRJM3P.jpg)
 
 
-Contributing
+## Contributing
 Contributions to the Habitable Planets are welcome. Please read CONTRIBUTING.md for details on our code of conduct and the process for submitting pull requests.
 
-Authors
+## Authors
 Hamza Odowa - Initial work - hamse47
-Acknowledgments
+
+## Acknowledgments
 NASA Exoplanet Archive for providing the data used in this project.
+
+## License
 This project is licensed under the MIT License - see the LICENSE.md file for details.
-```bash
-Feel free to modify and expand upon this template based on the specifics of your project, such as additional features, detailed instructions, and actual paths to screenshots.
-```
