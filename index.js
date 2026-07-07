@@ -5,7 +5,14 @@ const fs = require("fs");
 // Initialize an array to store habitable planets
 const habitablePlanets = [];
 
-// Define a function to determine if a planet is habitable based on certain criteria
+/**
+ * Determine whether a planet meets the habitability criteria.
+ * A planet is considered habitable when its disposition is CONFIRMED, its
+ * stellar insolation (koi_insol) is between 0.36 and 1.11, and its radius
+ * (koi_prad) is below 1.6 Earth radii.
+ * @param {Object} planet - A parsed CSV row keyed by column name.
+ * @returns {boolean} True if the planet is habitable, otherwise false.
+ */
 function isHabitablePlanet(planet) {
   // Check if the planet's disposition is confirmed and it falls within certain solar irradiance (koi_insol)
   // and planet radius (koi_prad) ranges that are considered habitable
