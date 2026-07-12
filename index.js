@@ -34,7 +34,7 @@ fs.createReadStream("kepler_data.csv")
   })
   .on("error", (err) => {
     // Log any errors that occur during parsing
-    console.log(err);
+    console.error(err);
   })
   .on("end", () => {
     // Once the file is fully read and processed, log the names of habitable planets
