@@ -19,6 +19,12 @@ function isHabitablePlanet(planet) {
 
 // Create a readable stream from the CSV file
 fs.createReadStream("kepler_data.csv")
+  .on("error", (err) => {
+    // Errors on the source stream (e.g. a missing CSV) are not forwarded
+    // through pipe(), so handle them here instead of crashing with a stack trace
+    console.error(`Could not read kepler_data.csv: ${err.message}`);
+    process.exitCode = 1;
+  })
   .pipe(
     parse({
       comment: "#", // Treat lines starting with '#' as comments and ignore them
