@@ -1,6 +1,8 @@
-// Import the parse function from the csv-parse library and the fs (File System) module
+// Import the parse function from the csv-parse library, plus the fs (File System)
+// and path modules
 const { parse } = require("csv-parse");
 const fs = require("fs");
+const path = require("path");
 
 // Initialize an array to store habitable planets
 const habitablePlanets = [];
@@ -17,8 +19,9 @@ function isHabitablePlanet(planet) {
   );
 }
 
-// Create a readable stream from the CSV file
-fs.createReadStream("kepler_data.csv")
+// Create a readable stream from the CSV file, resolved relative to this script so
+// the app works no matter which directory it is run from
+fs.createReadStream(path.join(__dirname, "kepler_data.csv"))
   .pipe(
     parse({
       comment: "#", // Treat lines starting with '#' as comments and ignore them
